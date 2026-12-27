@@ -2,7 +2,31 @@
 
 LifeDesk is a local-first personal life management application for daily tasks, appointments, bills, subscriptions, renewals and measurable goals.
 
-## Getting started
+[![Automated Tests](https://github.com/maabdullah97/lifedesk/actions/workflows/test.yml/badge.svg)](https://github.com/maabdullah97/lifedesk/actions/workflows/test.yml)
+
+**[Launch LifeDesk — Live Demo](https://maabdullah97.github.io/lifedesk/)**
+
+## Application Showcase
+
+### Dashboard — Light Mode
+
+![LifeDesk Light Dashboard](dashboard-light.webp)
+
+### Dashboard — Dark Mode
+
+![LifeDesk Dark Dashboard](dashboard-dark.webp)
+
+### Interactive Calendar
+
+![LifeDesk Calendar](calendar.webp)
+
+### Bills & Subscriptions
+
+![LifeDesk Bills and Subscriptions](subscriptions.webp)
+
+### Goal Tracking
+
+![LifeDesk Goals](goals.webp)## Getting started
 
 Open `index.html` in a current version of Microsoft Edge or Chrome. No server, account, API key, subscription or installation is needed. It starts with fictional example records. Choose **Start fresh** to create your own workspace.
 
